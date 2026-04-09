@@ -1,5 +1,5 @@
 apply plugin: 'java'
-apply plugin: 'maven'
+apply plugin: 'application'   // 🔥 ADD THIS
 
 group = 'com.example'
 version = '1.0-SNAPSHOT'
@@ -9,12 +9,13 @@ description = """MyMaventoGradle"""
 sourceCompatibility = 1.7
 targetCompatibility = 1.7
 
-
-
 repositories {
-        
-     maven { url "https://repo.maven.apache.org/maven2" }
+    maven { url "https://repo.maven.apache.org/maven2" }
 }
+
 dependencies {
     testCompile group: 'junit', name: 'junit', version:'3.8.1'
 }
+
+// 🔥 ADD THIS
+mainClassName = 'com.example.App'
